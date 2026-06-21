@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- .NET Framework 4.8 + WinForms. Pre 4.7 zmeň net48 na net47.
+       SDK-style projekt automaticky zahrnie všetky .cs súbory v priečinku. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Soft3D</AssemblyName>
+    <RootNamespace>Soft3D</RootNamespace>
+  </PropertyGroup>
+
+</Project>
